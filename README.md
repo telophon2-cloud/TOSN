@@ -34,5 +34,10 @@ pyinstaller --onefile --windowed main.py
 ```
 After the build is complete, you will find your standalone app inside the `dist/` directory.
 
-## 📄 License
-This project is open-source and developed by **VladisApps**. All rights reserved © 2026.
+## License
+
+Copyright (c) 2026 VladisApps
+
+Licensed under the VladisApps Public License v1.0.
+
+See the [LICENSE](LICENSE) file for details.
