@@ -1,0 +1,326 @@
+VLADISAPPS PUBLIC LICENSE
+Version 1.0 (VAPL-1.0)
+
+1. PURPOSE AND APPLICATION
+
+This license is intended to protect the freedom to use, study, modify,
+share and independently maintain software, preserve its authorship,
+and ensure that software incorporating it remains open under the
+conditions below.
+
+This license applies to a work when a copyright holder expressly
+identifies the work as licensed under this license. Copyright
+ownership is retained by its respective holders. This license does
+not transfer ownership or override rights granted under applicable law.
+
+2. DEFINITIONS
+
+"Licensed Work" means the software and other copyrightable material
+expressly offered under this license.
+
+"Covered Work" means the Licensed Work, any adaptation or modification
+of it, and any combined work incorporating its protected expression
+that constitutes a single derivative or combined copyrightable work
+under applicable law.
+
+"Source" means the human-readable, preferred form for editing a work.
+"Corresponding Source" means the complete Source of the Covered Work
+as actually distributed or operated, together with the build scripts,
+interface definitions, dependency information, configuration templates,
+and other materials reasonably necessary to build, install, run, and
+modify that version independently.
+
+Corresponding Source does not include unrelated user data, passwords,
+private service credentials, or general-purpose tools and independently
+available system libraries that are not part of the Covered Work.
+Necessary configuration must be provided in a usable form without
+disclosing confidential credentials or private data.
+
+"Distribute" means to provide a copy of a work to another person or
+legal entity, whether by download, physical delivery, incorporation
+into a product, or any other method.
+
+"Network Service" means functionality of a Covered Work made available
+for interaction by users outside the operating organization through a
+computer network, directly or through an intermediary interface.
+
+"Contributor" means a copyright holder who authorizes distribution of
+their contribution under this license.
+
+3. GRANT OF RIGHTS
+
+Subject to this license, each Contributor grants every recipient a
+worldwide, non-exclusive, royalty-free license for the duration of
+the applicable rights to use, run, reproduce, examine, adapt, combine,
+publish, and distribute the Licensed Work and Covered Works, in Source
+or executable form, for any purpose, including commercial purposes.
+
+These permissions are irrevocable while their conditions are satisfied.
+Mere private use, study, and modification do not require publication.
+Running the software alone does not signify acceptance of contractual
+obligations beyond those imposed by applicable law.
+
+4. RECIPROCAL LICENSING AND INTEGRATED WORKS
+
+If you Distribute a Covered Work or operate it as a Network Service,
+you must license the entire Covered Work under this version of the
+VladisApps Public License, make its Corresponding Source available
+under Section 5 or 6, and preserve notices under Section 7.
+
+This requirement is not limited to files copied from the original
+project. It extends to the integrated adaptations and components that
+form part of the same Covered Work, including newly written code that
+forms part of that work.
+
+Copying code into a different file, renaming it, compiling it into a
+binary, placing it behind a wrapper, or moving it into a separate
+process does not by itself exempt a Covered Work. The actual nature
+of the integration and its relationship under applicable copyright
+law determine the scope.
+
+Genuinely separate and independent works do not become Covered Works
+merely because they share a distribution medium, communicate over
+ordinary interfaces, run on the same system, or are supplied with the
+Licensed Work. You need not relicense those independent works.
+
+If you lack authority to license every part of a Covered Work under
+these terms, you may not Distribute it or operate it as a Network
+Service in reliance on this license. Other permissions separately
+obtained from the relevant rights holders remain unaffected.
+
+5. SOURCE AVAILABILITY ON DISTRIBUTION
+
+Whenever you Distribute a Covered Work, you must provide its
+Corresponding Source to every recipient or provide a clear, working
+means for every recipient to obtain it electronically without an
+additional charge.
+
+The Source must match the distributed version, including changes
+and integrated material covered by Section 4. A link to an earlier
+upstream version is insufficient if your version differs.
+
+If you rely on a download link instead of delivering the Source with
+each copy, maintain access for at least three years after your final
+distribution of that version, or deliver that Source directly to the
+recipients before discontinuing the link.
+
+Recipients may further distribute the Source and executable copies
+under this license. Access shall not require a separate restrictive
+agreement, a paid subscription, or an account whose terms limit the
+rights granted here.
+
+6. SOURCE AVAILABILITY FOR NETWORK SERVICES
+
+If you operate a Covered Work as a Network Service, you must offer
+every user of that service the Corresponding Source of the deployed
+Covered Work, including your modifications, by a clear and reasonably
+accessible electronic means at no additional charge.
+
+The offer must be present throughout operation of the relevant version
+and must not be hidden behind a separate payment or restrictive
+agreement. A user who obtains the Source may independently build,
+modify, operate, and redistribute it under this license.
+
+For a service accessed through a graphical interface, command-line
+interface, API, or other intermediary, provide an appropriate notice
+through that interface or clearly accessible accompanying documentation.
+
+This obligation also applies when the Covered Work is unmodified.
+It does not require disclosure of independent services, private user
+information, or credentials excluded by Section 2.
+
+This license does not oblige an operator to provide free hosting,
+computing resources, support, or access to a paid service.
+
+7. AUTHORSHIP, ORIGIN, AND NOTICES
+
+Whenever you Distribute a Covered Work or operate it as a Network
+Service, you must:
+
+(a) preserve existing copyright notices, author names or pseudonyms,
+    license notices, and repository references identifying its origin,
+    to the extent they are accurate and reasonably related to the work;
+
+(b) identify the original project and author or authors, as recorded
+    in the Licensed Work, and retain the original project repository
+    URL if one was supplied;
+
+(c) give reasonable notice that the work has been modified, identify
+    the modified version, and provide a summary or record of significant
+    changes;
+
+(d) include a complete, unaltered copy of this license and make clear
+    which material is governed by it;
+
+(e) make the attribution and Source information reasonably discoverable
+    by recipients and service users. An About, Credits, Third-Party
+    Notices or equivalent section is sufficient where available.
+    Documentation or an appropriate machine-readable notice may be used
+    where there is no suitable user-facing interface.
+
+Attribution must distinguish original contributions from later changes
+and must not imply endorsement, sponsorship, or approval by an author.
+This license grants no trademark rights beyond reasonable identification
+of origin.
+
+8. COMMERCIAL USE AND USER FREEDOM
+
+You may sell copies of software, accept donations, charge for support,
+offer paid hosting, or provide other paid services.
+
+You may not impose a royalty, subscription, or other continuing payment
+as a condition of exercising the rights already granted under this
+license in copies lawfully received.
+
+Recipients may change or remove local payment checks and other
+restrictions in Covered Works they are authorized to modify, and may
+distribute the resulting versions under this license. This permission
+does not authorize unauthorized access to third-party services, systems,
+accounts, or data, or the use of proprietary material outside the
+Covered Work.
+
+No recipient is required to obtain another license from you to exercise
+the rights granted here.
+
+9. INSTALLATION AND TECHNICAL RESTRICTIONS
+
+If you Distribute a Covered Work for use on a device and retain the
+ability to install or authorize updated versions on that device, you
+must provide the recipient with the information and practical means
+needed to install and run their own modified Covered Work.
+
+You may use security mechanisms, including signing and verification,
+provided that they do not prevent authorized recipients from installing
+and executing modified versions of the Covered Work solely because
+those versions were modified. A secure user-controlled authorization
+method may satisfy this requirement without disclosure of confidential
+signing keys.
+
+To the extent permitted by law, you must not invoke rights against
+circumvention of technical protections to prevent recipients from
+exercising permissions granted by this license.
+
+You are not required to provide warranty or support for modified
+versions, or to permit modified software to access a network where its
+behavior compromises security, integrity, or lawful access controls.
+
+10. NO ADDITIONAL RESTRICTIONS
+
+You must not attach terms, non-disclosure obligations, technical
+conditions, or downstream licensing requirements that prevent any
+recipient from exercising the rights granted by this license.
+
+Separate agreements concerning support, hosting, trademarks, or other
+independent services are allowed if they do not restrict these rights
+in the Covered Work itself.
+
+Every recipient obtains the relevant license rights directly from the
+Contributors. You may not sublicense the Covered Work on proprietary
+terms in reliance on this license.
+
+11. PATENT RIGHTS
+
+Each Contributor grants recipients a worldwide, non-exclusive,
+royalty-free patent license for patent claims that the Contributor has
+authority to license and that would necessarily be infringed by using
+or distributing the Contributor's contribution as submitted, alone or
+as incorporated into the Licensed Work at the time of contribution.
+
+The patent grant does not cover claims infringed solely by later
+modifications unrelated to that contribution.
+
+If you initiate patent litigation alleging that the Licensed Work or
+a contribution to it, as supplied under this license, infringes a
+patent, your patent permissions under this license terminate for that
+work, to the extent permitted by applicable law.
+
+You must not knowingly arrange patent permissions for selected
+recipients in order to deny other recipients the rights necessary to
+exercise the permissions of this license in the same Covered Work.
+
+12. VIOLATIONS AND REINSTATEMENT
+
+Acts requiring permission under this license that do not comply with
+its conditions are not authorized. Your rights under this license
+terminate when you materially violate its conditions.
+
+If you stop the violation and restore compliance, your rights are
+provisionally reinstated unless and until the relevant rights holder
+expressly terminates them. Reinstatement becomes permanent if the
+rights holder does not give notice of the violation within 60 days
+after you restore compliance.
+
+If this is your first notice of violation from a particular rights
+holder, your rights from that holder are permanently reinstated if
+you fully remedy the violation within 30 days of receiving notice.
+
+Termination of your rights does not invalidate the rights of recipients
+who lawfully obtained the work and remain in compliance. Rights holders
+retain any remedies available under applicable law for past violations.
+
+13. THIRD-PARTY MATERIAL AND OTHER LICENSES
+
+This license governs only material for which the relevant rights holders
+have granted the necessary permissions. Third-party dependencies and
+independent works remain subject to their own licenses.
+
+The fact that another license is an open-source license does not
+automatically make it compatible with this license. Combining material
+is permitted only when all applicable licensing obligations can be
+satisfied. This license does not authorize removal of notices or
+relicensing of third-party material without sufficient permission.
+
+A rights holder may offer their own material under additional licenses.
+Such an offer does not extinguish permissions already validly granted
+under this license.
+
+14. DISCLAIMER OF WARRANTY
+
+TO THE MAXIMUM EXTENT ALLOWED BY APPLICABLE LAW, THE WORK IS PROVIDED
+AS IS, WITHOUT EXPRESS OR IMPLIED WARRANTIES, INCLUDING WARRANTIES
+OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY,
+SECURITY, AND NON-INFRINGEMENT.
+
+THE RECIPIENT ASSUMES THE RISKS OF USING, MODIFYING, AND DISTRIBUTING
+THE WORK. ANY SEPARATE WARRANTY MUST BE EXPRESSLY PROVIDED BY THE PARTY
+OFFERING IT.
+
+15. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT ALLOWED BY APPLICABLE LAW, NO CONTRIBUTOR OR
+RIGHTS HOLDER IS LIABLE FOR LOSSES OR DAMAGES ARISING FROM THE WORK
+OR ITS USE, INABILITY TO BE USED, OR DISTRIBUTION, WHETHER DIRECT,
+INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL, UNLESS THAT PARTY
+HAS EXPRESSLY AGREED OTHERWISE.
+
+NOTHING IN THIS LICENSE EXCLUDES LIABILITY OR MANDATORY RIGHTS THAT
+CANNOT LAWFULLY BE EXCLUDED.
+
+16. INTERPRETATION AND VERSION
+
+If any provision cannot be enforced under applicable law, it shall be
+limited only to the extent necessary; the remaining provisions shall
+continue to apply where legally possible. No such limitation supplies
+permissions that a rights holder has not granted.
+
+This license is version 1.0. No later version applies automatically
+unless the relevant rights holders expressly permit its use.
+
+END OF TERMS
+
+APPLICATION NOTICE
+
+To apply this license, include this complete text in your project and
+identify the project and its copyright holder in a notice such as:
+
+    Copyright (c) [year] [copyright holder]
+    Project: [project name]
+    Original repository: [repository URL]
+    Licensed under the VladisApps Public License, Version 1.0.
+    SPDX-License-Identifier: LicenseRef-VAPL-1.0
+
+Replace the bracketed fields with accurate information in the project's
+notices or README. The LicenseRef identifier is a custom identifier,
+not an official SPDX License List entry.
+
+The license text itself may be copied and redistributed without change.
